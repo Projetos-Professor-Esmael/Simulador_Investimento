@@ -1,32 +1,347 @@
 {
- "generated_at": "2026-12-09T23:55:40.003513+00:00",
+ "generated_at": "2026-12-11T02:22:08.188608+00:00",
  "items": [
   {
-   "title": "Reforma tributária: Senado aprova CBS de 10,5% para 2027",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/reforma-tributaria-senado-aprova-cbs-de-105-para-2027",
-   "source": "Agência Brasil",
-   "published": "2026-12-09T23:48:00+00:00",
-   "sources": 3
+   "title": "Fachin se reúne com Trabuco e diz que fiscal precisa respeitar equilibrio institucional",
+   "link": "https://g1.globo.com/economia/blog/ana-flor/post/2026/12/10/fachin-se-reune-com-trabuco-e-diz-que-fiscal-precisa-respeitar-equilibrio-institucional.ghtml",
+   "source": "g1 Economia",
+   "published": "2026-12-11T01:34:24+00:00",
+   "sources": 1
   },
   {
-   "title": "Senado discute PEC que prevê corte de emendas parlamentares e redução de gastos públicos",
+   "title": "Câmara discute PEC fiscal que pode levar a uma economia de cerca de R$ 70 bi em 2027",
+   "link": "https://www.infomoney.com.br/politica/camara-discute-pec-fiscal-que-pode-levar-a-uma-economia-de-cerca-de-r-70-bi-em-2027/",
+   "source": "InfoMoney",
+   "published": "2026-12-11T00:54:18+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Dia de Sorte: confira o resultado do concurso 1369 sorteado nesta quinta-feira (10)",
+   "link": "https://www.infomoney.com.br/consumo/dia-de-sorte-confira-o-resultado-do-concurso-1369-sorteado-nesta-quinta-feira-10/",
+   "source": "InfoMoney",
+   "published": "2026-12-11T00:24:05+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Mega-Sena 3.097 acumula e prêmio vai a R$ 12 milhões; veja os números sorteados",
+   "link": "https://g1.globo.com/loterias/mega-sena/noticia/2026/12/10/mega-sena-concurso-3097-veja-os-numeros-sorteados.ghtml",
+   "source": "g1 Economia",
+   "published": "2026-12-11T00:17:16+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Quina hoje, concurso 7183: confira o resultado sorteado nesta quinta-feira (10)",
+   "link": "https://www.infomoney.com.br/consumo/quina-hoje-concurso-7183-confira-o-resultado-sorteado-nesta-quinta-feira-10/",
+   "source": "InfoMoney",
+   "published": "2026-12-11T00:10:19+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Lotofácil hoje, concurso 3851: confira o resultado sorteado nesta quinta-feira (10)",
+   "link": "https://www.infomoney.com.br/consumo/lotofacil-hoje-concurso-3851-confira-o-resultado-sorteado-nesta-quinta-feira-10/",
+   "source": "InfoMoney",
+   "published": "2026-12-11T00:08:59+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Mega-Sena hoje, concurso 3097: Confira o resultado sorteado nesta quinta-feira (10)",
+   "link": "https://www.infomoney.com.br/consumo/mega-sena-hoje-concurso-3097-confira-o-resultado-sorteado-nesta-quinta-feira-10/",
+   "source": "InfoMoney",
+   "published": "2026-12-11T00:07:42+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Transferência internacional: como enviar dinheiro para outros países pelo celular?",
+   "link": "https://g1.globo.com/economia/especial-publicitario/western-union/noticia/2026/12/10/transferencia-internacional-como-enviar-dinheiro-para-outros-paises-pelo-celular.ghtml",
+   "source": "g1 Economia",
+   "published": "2026-12-10T23:45:08+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Câmara começa a discutir PEC do ajuste fiscal aprovada pelo Senado",
+   "link": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
+   "source": "g1 Economia",
+   "published": "2026-12-10T23:44:43+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Reforma exigirá revisão completa para garantir competitividade, dizem tributaristas",
+   "link": "https://www.infomoney.com.br/minhas-financas/reforma-exigira-revisao-completa-para-garantir-competitividade-dizem-tributaristas/",
+   "source": "InfoMoney",
+   "published": "2026-12-10T23:40:43+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Dólar sobe 1,71% e fecha próximo de R$ 5,80 em dia de aversão ao risco",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-171-e-fecha-proximo-de-r-580-em-dia-de-aversao-ao-risco",
+   "source": "Agência Brasil",
+   "published": "2026-12-10T23:15:00+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Reforma tira pedágio para negócios e turbina previdência: o 4º dia de Onde Investir",
+   "link": "https://www.infomoney.com.br/onde-investir/onde-investir-2027-reforma-tributaria-alta-renda-sucessao/",
+   "source": "InfoMoney",
+   "published": "2026-12-10T23:07:26+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Desoneração de gasolina e etanol é prorrogada até fim do ano",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/desoneracao-de-gasolina-e-etanol-e-prorrogada-ate-fim-do-ano",
+   "source": "Agência Brasil",
+   "published": "2026-12-10T22:56:00+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Urnas, fundão e elogios a Motta e Alcolumbre: os recados de Lula em diplomação",
+   "link": "https://www.infomoney.com.br/politica/urnas-fundao-e-elogios-a-motta-e-alcolumbre-os-recados-de-lula-em-diplomacao/",
+   "source": "InfoMoney",
+   "published": "2026-12-10T22:55:35+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Rafael Fonteles é convidado para o MEC e ganha espaço na sucessão de Lula",
+   "link": "https://www.infomoney.com.br/politica/rafael-fonteles-e-convidado-para-o-mec-e-ganha-espaco-na-sucessao-de-lula/",
+   "source": "InfoMoney",
+   "published": "2026-12-10T22:11:16+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Lula é diplomado pelo TSE e diz que quarto mandato marca o “fim de um ciclo”",
+   "link": "https://www.infomoney.com.br/politica/lula-e-diplomado-pelo-tse-e-diz-que-quarto-mandato-marca-o-fim-de-um-ciclo/",
+   "source": "InfoMoney",
+   "published": "2026-12-10T22:03:35+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Fazenda: Trabuco manterá chefes da Receita Federal e da PGFN",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fazenda-trabuco-mantera-chefes-da-receita-federal-e-da-pgfn",
+   "source": "Agência Brasil",
+   "published": "2026-12-10T21:53:00+00:00",
+   "sources": 1
+  },
+  {
+   "title": "INSS alerta para golpes relacionados à prova de vida",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inss-alerta-para-golpes-relacionados-prova-de-vida",
+   "source": "Agência Brasil",
+   "published": "2026-12-10T20:54:00+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Itaú recebe aval nos EUA para abrir banco e aguarda última autorização para operar no país",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/10/itau-recebe-aval-nos-eua-para-abrir-banco-e-aguarda-ultima-autorizacao-para-operar-no-pais.ghtml",
+   "source": "g1 Economia",
+   "published": "2026-12-10T20:47:28+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Senado aprova projeto que taxa big techs e aumenta imposto sobre bancos",
    "link": "https://g1.globo.com/politica/ao-vivo/senado-pec-ajuste-fical.ghtml",
    "source": "g1 Economia",
-   "published": "2026-12-09T23:53:34+00:00",
+   "published": "2026-12-10T19:52:29+00:00",
    "sources": 1
   },
   {
-   "title": "Copom cita cautela, mas parte dos economistas crê em cortes na Selic ainda em 2027",
-   "link": "https://www.infomoney.com.br/economia/selic-1375-economistas-divergem-cortes-pausa-2027/",
-   "source": "InfoMoney",
-   "published": "2026-12-09T23:29:28+00:00",
+   "title": "Por que Netflix, YouTube e redes sociais vão pagar mais impostos no Brasil — e o que isso muda pra você",
+   "link": "https://g1.globo.com/tecnologia/noticia/2026/12/10/por-que-netflix-youtube-e-redes-sociais-vao-pagar-mais-impostos-no-brasil-e-o-que-isso-muda-pra-voce.ghtml",
+   "source": "g1 Economia",
+   "published": "2026-12-10T19:09:36+00:00",
    "sources": 1
   },
   {
-   "title": "Renda fixa carro-chefe e 15% em dólar: os destaques da Super Quarta no Onde Investir",
-   "link": "https://www.infomoney.com.br/onde-investir/onde-investir-2027-renda-fixa-exterior/",
-   "source": "InfoMoney",
-   "published": "2026-12-09T23:21:00+00:00",
+   "title": "O impacto dos kits chineses CKD na produção de carros e por que a Anfavea vê risco para o Brasil",
+   "link": "https://g1.globo.com/carros/noticia/2026/12/10/kits-chineses-ckd-anfavea.ghtml",
+   "source": "g1 Economia",
+   "published": "2026-12-10T19:07:45+00:00",
+   "sources": 1
+  },
+  {
+   "title": "DeepSeek mira IPO de US$ 250 bilhões e quer entrar para o grupo das gigantes da IA até fevereiro, diz agência",
+   "link": "https://g1.globo.com/tecnologia/noticia/2026/12/10/deepseek-mira-ipo-de-us-250-bilhoes-e-quer-entrar-para-o-grupo-das-gigantes-da-ia-ate-fevereiro-diz-agencia.ghtml",
+   "source": "g1 Economia",
+   "published": "2026-12-10T18:26:19+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Prazo extra para CNH vencida acabou; veja como renovar de graça",
+   "link": "https://g1.globo.com/carros/noticia/2026/12/10/prazo-extra-cnh.ghtml",
+   "source": "g1 Economia",
+   "published": "2026-12-10T18:22:05+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Perícia médica poderá ser realizada em casa ou no hospital para segurados do INSS que tiverem dificuldade de locomoção",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/10/pericia-medica-podera-ser-realizada-em-casa-ou-no-hospital-para-segurados-do-inss-que-tiverem-dificuldade-de-locomocao.ghtml",
+   "source": "g1 Economia",
+   "published": "2026-12-10T17:42:01+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Milei promulga reforma do Banco Central da Argentina; veja o que muda e os efeitos esperados",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/10/milei-promulga-reforma-do-banco-central-da-argentina-veja-o-que-muda-e-os-efeitos-esperados.ghtml",
+   "source": "g1 Economia",
+   "published": "2026-12-10T16:03:04+00:00",
+   "sources": 1
+  },
+  {
+   "title": "SpaceX anuncia projeto de superinteligência artificial e prevê US$ 164 bilhões em investimentos",
+   "link": "https://g1.globo.com/tecnologia/noticia/2026/12/10/spacex-anuncia-projeto-de-superinteligencia-artificial-e-preve-us-164-bilhoes-em-investimentos.ghtml",
+   "source": "g1 Economia",
+   "published": "2026-12-10T15:52:27+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Câmara do DF aprova projetos que autorizam vender ou federalizar BRB",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/camara-do-df-aprova-projetos-que-autorizam-vender-ou-federalizar-brb",
+   "source": "Agência Brasil",
+   "published": "2026-12-10T14:55:00+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Às vésperas de encontro com Xi Jinping, Trump anuncia prorrogação de trégua comercial com a China",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/10/trump-eua-china-tregua.ghtml",
+   "source": "g1 Economia",
+   "published": "2026-12-10T14:32:33+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Trabalho temporário não implica perda do Bolsa Família, diz ministro",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/trabalho-temporario-nao-implica-perda-do-bolsa-familia-diz-ministro",
+   "source": "Agência Brasil",
+   "published": "2026-12-10T14:28:00+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Serviços caem 0,3% em outubro, afetados pelo fim de propaganda de bets",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/servicos-caem-03-em-outubro-afetados-pelo-fim-de-propaganda-de-bets",
+   "source": "Agência Brasil",
+   "published": "2026-12-10T14:21:00+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Brasil capta 4,5 bilhões de iuanes com emissão inédita de 'panda bonds' na China",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/10/brasil-emite-45-bi-de-iuanes-em-titulos-no-mercado-da-china.ghtml",
+   "source": "g1 Economia",
+   "published": "2026-12-10T13:50:21+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Abono salarial 2027 começa a ser pago dia 15 de fevereiro",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/abono-salarial-2027-comeca-ser-pago-dia-15-de-fevereiro",
+   "source": "Agência Brasil",
+   "published": "2026-12-10T13:04:00+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Brasileiros viajaram mais em 2025; gasto com turismo bateu recorde",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasileiros-viajaram-mais-em-2025-e-gasto-com-turismo-bateu-recorde",
+   "source": "Agência Brasil",
+   "published": "2026-12-10T13:01:00+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Nestlé confirma ataque hacker que comprometeu dados de funcionários, consumidores e parceiros",
+   "link": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/10/nestle-confirma-ataque-hacker-contra-a-empresa-criminosos-pediram-resgate-de-80-milhoes-de-dolares.ghtml",
+   "source": "g1 Economia",
+   "published": "2026-12-10T12:56:42+00:00",
+   "sources": 1
+  },
+  {
+   "title": "App da Caixa fora do ar? Usuários relatam instabilidade em dia de pagamento unificado do Bolsa Família",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/10/caixa-bolsa-instabilidade.ghtml",
+   "source": "g1 Economia",
+   "published": "2026-12-10T12:53:53+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Dario Amodei, criador da IA Claude, é eleito a Pessoa do Ano pela revista 'Time'",
+   "link": "https://g1.globo.com/tecnologia/noticia/2026/12/10/dario-amodei-e-eleito-a-pessoa-do-ano-pela-revista-time.ghtml",
+   "source": "g1 Economia",
+   "published": "2026-12-10T12:50:50+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Como a classe média ganha dinheiro com os juros altos no Brasil (e também sofre com eles)",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/10/classe-media-juros-brasil.ghtml",
+   "source": "g1 Economia",
+   "published": "2026-12-10T12:32:57+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Dólar sobe e fecha a R$ 5,78 com temor de desidratação do pacote fiscal; Ibovespa cai",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/10/dolar-ibovespa.ghtml",
+   "source": "g1 Economia",
+   "published": "2026-12-10T12:00:20+00:00",
+   "sources": 1
+  },
+  {
+   "title": "ChatGPT foi o app gratuito mais baixado no iPhone no Brasil em 2026; veja a lista completa",
+   "link": "https://g1.globo.com/tecnologia/noticia/2026/12/10/chatgpt-foi-o-app-gratuito-mais-baixado-no-iphone-no-brasil-veja-a-lista-completa.ghtml",
+   "source": "g1 Economia",
+   "published": "2026-12-10T11:47:27+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Governo prorroga desoneração da gasolina e etanol até o final de 2026",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/10/governo-prorroga-desoneracao-da-gasolina-e-etanol-ate-o-final-de-2026.ghtml",
+   "source": "g1 Economia",
+   "published": "2026-12-10T11:07:19+00:00",
+   "sources": 1
+  },
+  {
+   "title": "União Europeia fecha acordo para criar euro digital e reduzir dependência dos EUA",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/10/ue-alcanca-acordo-sobre-o-euro-digital.ghtml",
+   "source": "g1 Economia",
+   "published": "2026-12-10T10:29:32+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Gás do Povo libera vale-recarga para 4,6 milhões de famílias",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/gas-do-povo-libera-vale-recarga-para-46-milhoes-de-familias",
+   "source": "Agência Brasil",
+   "published": "2026-12-10T10:00:00+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Festa da firma: pode beber, flertar e dançar? Veja como evitar gafes",
+   "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/10/festa-da-firma-como-evitar-gafes.ghtml",
+   "source": "g1 Economia",
+   "published": "2026-12-10T06:00:01+00:00",
+   "sources": 1
+  },
+  {
+   "title": "A fase 2 do ajuste fiscal de Lula  - O Assunto #1863",
+   "link": "https://g1.globo.com/podcast/o-assunto/noticia/2026/12/10/a-fase-2-do-ajuste-fiscal-de-lula-o-assunto-1863.ghtml",
+   "source": "g1 Economia",
+   "published": "2026-12-10T04:20:40+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Bolsa Família 2026: pagamentos de dezembro são realizados nesta quinta",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/10/bolsa-familia-2026-pagamentos-de-dezembro-sao-realizados-nesta-quinta.ghtml",
+   "source": "g1 Economia",
+   "published": "2026-12-10T03:00:01+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Mega-Sena pode pagar R$ 7 milhões nesta quinta-feira; g1 transmite ao vivo",
+   "link": "https://g1.globo.com/loterias/mega-sena/noticia/2026/12/10/mega-sena-pode-pagar-r-7-milhoes-nesta-quinta-feira-g1-transmite-ao-vivo.ghtml",
+   "source": "g1 Economia",
+   "published": "2026-12-10T03:00:01+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Quanta água e energia o ChatGPT gasta? OpenAI divulga dados sobre impacto ambiental de sua IA",
+   "link": "https://g1.globo.com/tecnologia/noticia/2026/12/09/openai-chatgpt-consumo-agua-energia.ghtml",
+   "source": "g1 Economia",
+   "published": "2026-12-10T01:38:01+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Ajuste fiscal: Câmara aprova projeto que taxa big techs e aumenta imposto sobre bancos; veja pontos",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/09/ajuste-fiscal-camara-projeto-que-taxa-big-techs-aumenta-imposto-sobre-bancos-e-legaliza-vapes-veja-pontos.ghtml",
+   "source": "g1 Economia",
+   "published": "2026-12-10T01:20:52+00:00",
    "sources": 1
   },
   {
@@ -34,69 +349,6 @@
    "link": "https://g1.globo.com/politica/noticia/2026/12/09/senado-aprova-regulacao-do-streaming-com-cota-de-conteudo-nacional-e-contribuicao-de-ate-3percent-das-plataformas.ghtml",
    "source": "g1 Economia",
    "published": "2026-12-09T23:19:17+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Dólar cai 0,70% e fecha abaixo de R$ 5,70 em dia de Copom",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-070-e-fecha-abaixo-de-r-570-em-dia-de-copom",
-   "source": "Agência Brasil",
-   "published": "2026-12-09T22:58:00+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Entidades criticam manutenção dos juros e voltam a defender ajuste fiscal",
-   "link": "https://www.infomoney.com.br/economia/entidades-criticam-manutencao-dos-juros-e-voltam-a-defender-ajuste-fiscal/",
-   "source": "InfoMoney",
-   "published": "2026-12-09T22:54:42+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Câmara discute projeto que aumenta impostos de big techs",
-   "link": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
-   "source": "g1 Economia",
-   "published": "2026-12-09T22:54:01+00:00",
-   "sources": 1
-  },
-  {
-   "title": "USDA inicia nova investigação sobre JBS e National Beef, da MBRF",
-   "link": "https://www.infomoney.com.br/mercados/usda-inicia-nova-investigacao-sobre-jbs-e-national-beef-da-mbrf-diz-wsj/",
-   "source": "InfoMoney",
-   "published": "2026-12-09T22:52:56+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Endividamento das famílias volta a subir após 2 meses e atinge 81,8% em novembro",
-   "link": "https://www.infomoney.com.br/economia/endividamento-das-familias-volta-a-subir-apos-2-meses-e-atinge-818-em-novembro/",
-   "source": "InfoMoney",
-   "published": "2026-12-09T22:31:02+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Selic parada e fiscal fraco: onde investir até o fim do ano em renda fixa e bolsa",
-   "link": "https://www.infomoney.com.br/onde-investir/pacote-fiscal-copom-o-que-fazer-renda-fixa-bolsa-dolar/",
-   "source": "InfoMoney",
-   "published": "2026-12-09T22:27:31+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Nvidia alerta para multas “relevantes” ligadas a um cliente e a Taiwan",
-   "link": "https://www.infomoney.com.br/business/nvidia-alerta-para-multas-relevantes-ligadas-a-um-cliente-e-a-taiwan/",
-   "source": "InfoMoney",
-   "published": "2026-12-09T22:25:16+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Selic fica em 13,75%: veja quanto rendem R$ 10 mil em CDB, Tesouro, LCA e poupança",
-   "link": "https://www.infomoney.com.br/onde-investir/selic-fica-em-1375-veja-quanto-rendem-r-10-mil-em-cdb-tesouro-lca-e-poupanca/",
-   "source": "InfoMoney",
-   "published": "2026-12-09T22:25:01+00:00",
-   "sources": 1
-  },
-  {
-   "title": "13 ações devem pagar dividendos acima do CDI com Selic em 13,75%; veja quais",
-   "link": "https://www.infomoney.com.br/onde-investir/13-acoes-devem-pagar-dividendos-acima-do-cdi-com-selic-em-1375-veja-quais/",
-   "source": "InfoMoney",
-   "published": "2026-12-09T22:24:37+00:00",
    "sources": 1
   },
   {
@@ -121,13 +373,6 @@
    "sources": 1
   },
   {
-   "title": "Copom mantém juros básicos em 13,75% ao ano pela segunda vez seguida",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/copom-mantem-juros-basicos-em-1375-ao-ano-por-segunda-vez-seguida",
-   "source": "Agência Brasil",
-   "published": "2026-12-09T21:57:00+00:00",
-   "sources": 1
-  },
-  {
    "title": "Brasil cai para 3º no ranking de maiores juros reais do mundo após Copom manter Selic; veja lista",
    "link": "https://g1.globo.com/economia/noticia/2026/12/09/ranking-juro-real-dezembro.ghtml",
    "source": "g1 Economia",
@@ -146,13 +391,6 @@
    "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/09/brasil-reage-a-decisao-da-ue-de-manter-restricao-a-carne-de-frango-e-ao-mel-brasileiros-e-ameaca-tomar-medidas.ghtml",
    "source": "g1 Economia",
    "published": "2026-12-09T21:52:37+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Emprego na indústria cai 0,5% e atinge menor nível em dois anos",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/emprego-na-industria-cai-05-e-atinge-menor-nivel-em-dois-anos",
-   "source": "Agência Brasil",
-   "published": "2026-12-09T20:58:00+00:00",
    "sources": 1
   },
   {
@@ -181,244 +419,6 @@
    "link": "https://g1.globo.com/economia/noticia/2026/12/09/decisao-fed-dezembro.ghtml",
    "source": "g1 Economia",
    "published": "2026-12-09T19:00:16+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Prazo de validade das CNHs prorrogadas termina nesta quarta; veja como renovar",
-   "link": "https://g1.globo.com/carros/noticia/2026/12/09/cnh-prazo.ghtml",
-   "source": "g1 Economia",
-   "published": "2026-12-09T18:57:36+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Mercado de carros cresceu no Brasil 'destruindo valor da cadeia', diz presidente da Anfavea",
-   "link": "https://g1.globo.com/carros/noticia/2026/12/09/anfavea-analise.ghtml",
-   "source": "g1 Economia",
-   "published": "2026-12-09T18:57:20+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Abono salarial PIS/Pasep 2027: veja calendário, quem tem direito e as regras para receber",
-   "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/09/abono-salarial-pispasep-2027-calendario-de-pagamentos.ghtml",
-   "source": "g1 Economia",
-   "published": "2026-12-09T18:50:13+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Congresso articula diminuir corte de emendas; mudança reduz economia proposta pelo governo",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/09/congresso-articula-cortar-emendas-de-bancada-em-70percent-mudanca-reduz-economia-proposta-pelo-governo.ghtml",
-   "source": "g1 Economia",
-   "published": "2026-12-09T17:57:20+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Volkswagen oferece até € 50 mil extras para acelerar demissões voluntárias na Alemanha",
-   "link": "https://g1.globo.com/carros/noticia/2026/12/09/volkswagen-oferece-bonus-de-ate-euro-50-mil-para-funcionarios-que-aceitarem-pedir-demissao.ghtml",
-   "source": "g1 Economia",
-   "published": "2026-12-09T16:47:09+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Bancos encerraram 392 contas de pessoas politicamente expostas em 2025, aponta levantamento",
-   "link": "https://g1.globo.com/economia/noticia/2026/12/09/bancos-encerraram-392-contas-de-pessoas-politicamente-expostas-em-2025-aponta-levantamento.ghtml",
-   "source": "g1 Economia",
-   "published": "2026-12-09T16:30:07+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Sul e Sudeste concentram data centers no país, mostra pesquisa",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/sul-e-sudeste-concentram-data-centers-no-pais-mostra-pesquisa",
-   "source": "Agência Brasil",
-   "published": "2026-12-09T15:31:00+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Brasil tem 535 data centers em operação, revela estudo inédito",
-   "link": "https://g1.globo.com/tecnologia/noticia/2026/12/09/brasil-data-centers.ghtml",
-   "source": "g1 Economia",
-   "published": "2026-12-09T15:30:00+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Anthropic vai impedir usuários de desenvolver métodos novos ou aprimorados para quebrar criptografia",
-   "link": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/09/anthropic-vai-impedir-usuarios-de-desenvolver-metodos-novos-ou-aprimorados-para-quebrar-criptografia.ghtml",
-   "source": "g1 Economia",
-   "published": "2026-12-09T14:39:22+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Ministro Jorge Oliveira toma posse como presidente do TCU",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/09/ministro-jorge-oliveira-toma-posse-como-presidente-do-tcu.ghtml",
-   "source": "g1 Economia",
-   "published": "2026-12-09T14:04:56+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Vevo, plataforma de videoclipes, será encerrada em 2027",
-   "link": "https://g1.globo.com/tecnologia/noticia/2026/12/09/vevo-plataforma-de-videoclipes-sera-encerrada-em-2027.ghtml",
-   "source": "g1 Economia",
-   "published": "2026-12-09T13:52:16+00:00",
-   "sources": 1
-  },
-  {
-   "title": "“Medidas atingem andar de cima”, diz Boulos sobre ajuste fiscal",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/medidas-atingem-andar-de-cima-diz-boulos-sobre-ajuste-fiscal",
-   "source": "Agência Brasil",
-   "published": "2026-12-09T13:45:00+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Quase metade dos carros novos no DF é elétrica ou híbrida; veja ranking por estado",
-   "link": "https://g1.globo.com/carros/noticia/2026/12/09/ranking-eletricos-hibridos-por-estado.ghtml",
-   "source": "g1 Economia",
-   "published": "2026-12-09T13:44:03+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Poupança tem maior retirada em novembro desde 1995",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/poupanca-tem-maior-retirada-em-novembro-desde-1995",
-   "source": "Agência Brasil",
-   "published": "2026-12-09T13:41:00+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Endividamento das famílias volta a subir, mas inadimplência cai ao menor nível desde abril de 2025",
-   "link": "https://g1.globo.com/economia/noticia/2026/12/09/inadimplencia-pesquisa-endividamento-cnc.ghtml",
-   "source": "g1 Economia",
-   "published": "2026-12-09T13:32:46+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Trump pressiona Fed por juros menores e diz que EUA deveriam ter a menor taxa do mundo",
-   "link": "https://g1.globo.com/economia/noticia/2026/12/09/trump-fed-juros.ghtml",
-   "source": "g1 Economia",
-   "published": "2026-12-09T13:02:13+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Relator propõe reduzir para 10,5% alíquota do novo imposto sobre consumo do governo; comissão do Senado deve votar nesta quarta",
-   "link": "https://g1.globo.com/economia/noticia/2026/12/09/relator-propoe-reduzir-para-105percent-aliquota-do-novo-imposto-sobre-consumo-do-governo-comissao-do-senado-deve-votar-nesta-quarta.ghtml",
-   "source": "g1 Economia",
-   "published": "2026-12-09T12:51:28+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Produção de veículos cresce 7,7% no Brasil, puxada pela montagem de kits importados",
-   "link": "https://g1.globo.com/carros/noticia/2026/12/09/producao-de-veiculos-no-brasil.ghtml",
-   "source": "g1 Economia",
-   "published": "2026-12-09T12:42:27+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Dólar cai e fecha a R$ 5,68, de olho nas decisões de juros no Brasil e nos EUA; Ibovespa sobe",
-   "link": "https://g1.globo.com/economia/noticia/2026/12/09/dolar-ibovespa.ghtml",
-   "source": "g1 Economia",
-   "published": "2026-12-09T12:00:14+00:00",
-   "sources": 1
-  },
-  {
-   "title": "UE não chega a acordo sobre retomada das exportações de frango do Brasil; tema vai a comitê em 2027",
-   "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/09/ue-nao-aprova-proposta-de-reabilitar-frango-do-brasil-decisao-vai-a-comite-em-2027.ghtml",
-   "source": "g1 Economia",
-   "published": "2026-12-09T11:54:41+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Spotify demite 400 funcionários e prevê novos cortes em 2027",
-   "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/09/spotify-anuncia-corte-postos-de-trabalho.ghtml",
-   "source": "g1 Economia",
-   "published": "2026-12-09T11:13:49+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Copom deve manter Selic em 13,75% na última reunião do ano",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/copom-deve-manter-selic-em-1375-na-ultima-reuniao-do-ano",
-   "source": "Agência Brasil",
-   "published": "2026-12-09T10:48:00+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Copa do Mundo, eleições, Claude e 'six seven': Google divulga os assuntos que bombaram no Brasil em 2026",
-   "link": "https://g1.globo.com/tecnologia/noticia/2026/12/09/copa-do-mundo-eleicoes-claude-e-six-seven-google-divulga-os-assuntos-que-bombaram-no-brasil-em-2026.ghtml",
-   "source": "g1 Economia",
-   "published": "2026-12-09T08:00:37+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Vaca com leite vazando: entenda o que acontece",
-   "link": "https://g1.globo.com/economia/agronegocios/globo-rural/noticia/2026/12/09/vaca-com-leite-vazando-entenda-o-que-acontece.ghtml",
-   "source": "g1 Economia",
-   "published": "2026-12-09T06:00:17+00:00",
-   "sources": 1
-  },
-  {
-   "title": "VÍDEO: veja 5 problemas no carro que podem causar um prejuízo enorme se você ignorar",
-   "link": "https://g1.globo.com/carros/noticia/2026/12/09/video-veja-5-problemas-no-carro-que-podem-causar-um-prejuizo-enorme-se-voce-ignorar.ghtml",
-   "source": "g1 Economia",
-   "published": "2026-12-09T05:00:41+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Presidente do BRB vai à Câmara do DF nesta quarta para explicar possível federalização do banco",
-   "link": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/09/presidente-do-brb-vai-a-camara-do-df-nesta-quarta-para-explicar-possivel-federalizacao-do-banco.ghtml",
-   "source": "g1 Economia",
-   "published": "2026-12-09T03:02:18+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Abono salarial PIS/Pasep 2026: mais de 265 mil trabalhadores ainda não sacaram o benefício",
-   "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/09/abono-salarial-pispasep-2026.ghtml",
-   "source": "g1 Economia",
-   "published": "2026-12-09T03:02:14+00:00",
-   "sources": 1
-  },
-  {
-   "title": "BC deve manter juros em 13,75% ao ano nesta quarta, mesmo nível do início do governo; veja 'sobe e desce' no 3º mandato de Lula",
-   "link": "https://g1.globo.com/economia/noticia/2026/12/09/bc-deve-manter-juro-em-1375percent-ao-ano-nesta-quarta-mesmo-nivel-do-inicio-do-governo-veja-sobe-e-desce-no-3o-mandato-de-lula.ghtml",
-   "source": "g1 Economia",
-   "published": "2026-12-09T03:02:04+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Mega-Sena 3.096 acumula e prêmio vai a R$ 7 milhões; veja os números sorteados",
-   "link": "https://g1.globo.com/loterias/mega-sena/noticia/2026/12/08/mega-sena-concurso-3096-confira-os-numeros-sorteados.ghtml",
-   "source": "g1 Economia",
-   "published": "2026-12-09T00:02:28+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Governo conclui Portal Único para simplificar comércio exterior",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-conclui-portal-unico-para-simplificar-comercio-exterior",
-   "source": "Agência Brasil",
-   "published": "2026-12-08T23:56:00+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Receita Federal apreende R$ 40 milhões em perfumes falsificados no Rio",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-federal-apreende-r-40-milhoes-em-perfumes-falsificados-no-rio",
-   "source": "Agência Brasil",
-   "published": "2026-12-08T23:43:00+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Novo pacote fiscal deve afetar 537 mil produtores rurais, o equivalente a 55% dos que declaram IR, diz CNA",
-   "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/08/cna-novo-pacote-fiscal.ghtml",
-   "source": "g1 Economia",
-   "published": "2026-12-08T20:55:42+00:00",
-   "sources": 1
-  },
-  {
-   "title": "É #FAKE que mudanças nas regras previdenciárias para 2027 tenham a ver com reeleição de Lula",
-   "link": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/08/e-fake-que-mudancas-nas-regras-previdenciarias-para-2027-tenham-a-ver-com-reeleicao-de-lula.ghtml",
-   "source": "g1 Economia",
-   "published": "2026-12-08T19:59:47+00:00",
-   "sources": 1
-  },
-  {
-   "title": "INSS divulga calendário de pagamentos de benefícios de 2027; veja datas",
-   "link": "https://g1.globo.com/economia/noticia/2026/12/08/inss-divulga-calendario-de-pagamentos-de-beneficios-de-2027-veja-datas.ghtml",
-   "source": "g1 Economia",
-   "published": "2026-12-08T19:07:43+00:00",
    "sources": 1
   }
  ]
