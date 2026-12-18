@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T15:37:14.150850+00:00",
+ "generated_at": "2026-12-18T21:39:01.055232+00:00",
  "items": [
   {
    "title": "Arrecadação federal bate recorde de R$ 253,9 bilhões em novembro",
@@ -23,80 +23,129 @@
    "sources": 2
   },
   {
-   "title": "Raízen conclui recuperação extrajudicial e abre caminho para separar negócios de energia e combustíveis",
+   "title": "Obra perdida há mais de 160 anos foi vendida por R$ 145, mas valia R$ 145 mil",
+   "link": "https://www.infomoney.com.br/mercados/obra-perdida-vendida-brecho-valia-145-mil/",
+   "source": "InfoMoney",
+   "published": "2026-12-18T21:30:00+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Raízen: novas ações caem até 34% na estreia, enquanto RAIZ55 salta após recuperação",
+   "link": "https://www.infomoney.com.br/mercados/raizen-novas-acoes-caem-ate-27-na-estreia-enquanto-raiz55-sobe-apos-recuperacao/",
+   "source": "InfoMoney",
+   "published": "2026-12-18T21:29:58+00:00",
+   "sources": 1
+  },
+  {
+   "title": "MRV (MRVE3): venda de ativos avança, mas ritmo lento e perdas preocupam; ação cai 7%",
+   "link": "https://www.infomoney.com.br/mercados/mrv-mrve3-venda-de-ativos-avanca-mas-ritmo-lento-e-perdas-preocupam-acao-cai/",
+   "source": "InfoMoney",
+   "published": "2026-12-18T21:26:01+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Ibovespa anda de lado, mas tem 3ª semana negativa seguida; dólar recua novamente",
+   "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-18122026/",
+   "source": "InfoMoney",
+   "published": "2026-12-18T21:25:19+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Suzano: ação sobe com nova projeção de investimentos favorecendo desalavancagem",
+   "link": "https://www.infomoney.com.br/mercados/suzano-suzb3-acao-sobe-com-nova-projecao-de-investimentos-favorecendo-desalavancagem/",
+   "source": "InfoMoney",
+   "published": "2026-12-18T21:24:38+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Acordo para salvar BRB prevê criação de estatal e empréstimo de R$ 3 bi da Caixa",
+   "link": "https://www.infomoney.com.br/economia/acordo-para-salvar-brb-preve-criacao-de-estatal-e-emprestimo-de-r-3-bi-da-caixa/",
+   "source": "InfoMoney",
+   "published": "2026-12-18T21:17:13+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Dólar hoje cai a R$ 5,65 ante o real em dia de avanço no exterior",
+   "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-18122026/",
+   "source": "InfoMoney",
+   "published": "2026-12-18T20:51:01+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Erika Hilton disputará prévias do PT à prefeitura de SP e buscará apoio de Lula",
+   "link": "https://www.infomoney.com.br/politica/erika-hilton-disputara-previas-do-pt-a-prefeitura-de-sp-e-buscara-apoio-de-lula/",
+   "source": "InfoMoney",
+   "published": "2026-12-18T20:42:46+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Por 7 a 3, STF mantém início da reforma tributária em 1º de janeiro",
+   "link": "https://www.infomoney.com.br/politica/por-7-a-3-stf-mantem-inicio-da-reforma-tributaria-em-1o-de-janeiro/",
+   "source": "InfoMoney",
+   "published": "2026-12-18T20:42:42+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Tesouro divulga cronograma de leilões de títulos para 2027; veja nova prateleira",
+   "link": "https://www.infomoney.com.br/onde-investir/tesouro-divulga-cronograma-de-leiloes-de-titulos-para-2027-veja-nova-prateleira/",
+   "source": "InfoMoney",
+   "published": "2026-12-18T20:41:27+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Como dívida recorde do México se compara à do Brasil e outros países da América Latina",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/18/como-divida-recorde-do-mexico-se-compara-a-do-brasil-e-outros-paises-da-america-latina.ghtml",
+   "source": "g1 Economia",
+   "published": "2026-12-18T20:25:52+00:00",
+   "sources": 1
+  },
+  {
+   "title": "EUA colocam unidade da Megaspeed, pivô de escândalo da Nvidia, em lista de restrições",
+   "link": "https://g1.globo.com/tecnologia/noticia/2026/12/18/eua-colocam-unidade-da-megaspeed-pivo-de-escandalo-da-nvidia-em-lista-de-restricoes.ghtml",
+   "source": "g1 Economia",
+   "published": "2026-12-18T19:26:46+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Dívida Pública Federal pode alcançar até R$ 11,5 trilhões em 2027",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/divida-publica-federal-pode-alcancar-ate-r-115-trilhoes-em-2027",
+   "source": "Agência Brasil",
+   "published": "2026-12-18T19:05:00+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Dívida pública pode chegar a R$ 11,5 trilhões em 2027, prevê Tesouro Nacional",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/18/divida-publica-pode-chegar-a-r-115-trilhoes-em-2027-preve-tesouro-nacional.ghtml",
+   "source": "g1 Economia",
+   "published": "2026-12-18T17:57:36+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Ao lado de Trabuco, Lula diz que ninguém pode gastar mais do que ganha: ‘Se errar no cálculo, quem paga é o povo brasileiro'",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/18/ao-lado-de-trabuco-lula-diz-que-ninguem-pode-gastar-mais-do-que-ganha-se-errar-no-calculo-quem-paga-e-o-povo-brasileiro.ghtml",
+   "source": "g1 Economia",
+   "published": "2026-12-18T16:21:14+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Lula sanciona lei que amplia incentivos fiscais e beneficia catadores de recicláveis",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/18/lula-sanciona-projeto-de-lei-que-preve-isencao-de-impostos-para-catadores.ghtml",
+   "source": "g1 Economia",
+   "published": "2026-12-18T15:45:25+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Salário mínimo deve chegar a R$ 1.743 em 2027",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/salario-minimo-deve-chegar-r-1743-em-2027",
+   "source": "Agência Brasil",
+   "published": "2026-12-18T15:43:00+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Raízen conclui recuperação extrajudicial de R$ 61,4 bilhões e prepara divisão de negócios",
    "link": "https://g1.globo.com/economia/noticia/2026/12/18/raizen-conclui-recuperacao-extrajudicial-e-abre-caminho-para-separar-negocios-de-energia-e-combustiveis.ghtml",
    "source": "g1 Economia",
    "published": "2026-12-18T15:28:45+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Raízen: novas ações caem até 27% na estreia, enquanto RAIZ55 sobe após recuperação",
-   "link": "https://www.infomoney.com.br/mercados/raizen-novas-acoes-caem-ate-27-na-estreia-enquanto-raiz55-sobe-apos-recuperacao/",
-   "source": "InfoMoney",
-   "published": "2026-12-18T15:16:44+00:00",
-   "sources": 1
-  },
-  {
-   "title": "SP registra 3º maior volume de chuva em 24h em um dezembro desde a década de 1960",
-   "link": "https://www.infomoney.com.br/brasil/sp-registra-3o-maior-volume-de-chuva-em-24h-em-um-dezembro-desde-a-decada-de-1960/",
-   "source": "InfoMoney",
-   "published": "2026-12-18T15:16:18+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Recebi da ministra Cármen Lúcia estudo preparatório sobre código de ética, diz Fachin",
-   "link": "https://www.infomoney.com.br/politica/recebi-da-ministra-carmen-lucia-estudo-preparatorio-sobre-codigo-de-etica-diz-fachin/",
-   "source": "InfoMoney",
-   "published": "2026-12-18T15:07:14+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Quem era ‘Tempestade’, influenciador encontrado morto em hotel do Paraná aos 27 anos?",
-   "link": "https://www.infomoney.com.br/brasil/quem-era-tempestade-influenciador-encontrado-morto-em-hotel-do-parana-aos-27-anos/",
-   "source": "InfoMoney",
-   "published": "2026-12-18T15:02:54+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Julgamento de ex-assessor que vazou informações de Moraes termina nesta sexta-feira",
-   "link": "https://www.infomoney.com.br/politica/julgamento-de-ex-assessor-que-vazou-informacoes-de-moraes-termina-nesta-sexta-feira/",
-   "source": "InfoMoney",
-   "published": "2026-12-18T15:01:58+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Tarcísio, senadores e deputados eleitos por São Paulo são diplomados nesta sexta",
-   "link": "https://www.infomoney.com.br/politica/tarcisio-senadores-e-deputados-eleitos-por-sao-paulo-sao-diplomados-nesta-sexta/",
-   "source": "InfoMoney",
-   "published": "2026-12-18T14:57:22+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Startups: Empresas de IA brasileiras batem recorde de captação em 2026",
-   "link": "https://www.infomoney.com.br/mercados/startups-empresas-de-ia-brasileiras-batem-recorde-de-captacao-em-2026/",
-   "source": "InfoMoney",
-   "published": "2026-12-18T14:56:41+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Fundadora da Theranos, Elizabeth Holmes tenta anular condenação por fraude",
-   "link": "https://www.infomoney.com.br/business/global/fundadora-da-theranos-elizabeth-holmes-tenta-anular-condenacao-por-fraude/",
-   "source": "InfoMoney",
-   "published": "2026-12-18T14:52:17+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Cautela com fiscal no Brasil e também no exterior: o que faz Ibovespa registrar queda",
-   "link": "https://www.infomoney.com.br/mercados/cautela-com-fiscal-no-brasil-e-tambem-no-exterior-o-que-faz-ibovespa-registrar-queda/",
-   "source": "InfoMoney",
-   "published": "2026-12-18T14:48:53+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Como é calculado o salário mínimo no Brasil?",
-   "link": "https://www.infomoney.com.br/minhas-financas/como-calcula-salario-minimo-brasil/",
-   "source": "InfoMoney",
-   "published": "2026-12-18T14:47:53+00:00",
    "sources": 1
   },
   {
@@ -135,7 +184,7 @@
    "sources": 1
   },
   {
-   "title": "Dólar opera em leve alta, com dados do setor externo e quadro fiscal no radar; Ibovespa cai",
+   "title": "Dólar fecha em queda, de olho na agenda fiscal e na alta dos juros no Japão; Ibovespa fica estável",
    "link": "https://g1.globo.com/economia/noticia/2026/12/18/dolar-ibovespa.ghtml",
    "source": "g1 Economia",
    "published": "2026-12-18T12:14:39+00:00",
@@ -268,20 +317,6 @@
    "sources": 1
   },
   {
-   "title": "Durigan elogia decisão da OMC sobre tarifas dos EUA ao Brasil",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/durigan-elogia-decisao-da-omc-sobre-tarifas-dos-eua-ao-brasil",
-   "source": "Agência Brasil",
-   "published": "2026-12-17T18:07:00+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Galípolo vê risco em punir bancos por recusarem serviços a políticos",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/galipolo-ve-risco-em-punir-bancos-por-recusarem-servicos-politicos",
-   "source": "Agência Brasil",
-   "published": "2026-12-17T18:04:00+00:00",
-   "sources": 1
-  },
-  {
    "title": "Teto Simples Nacional: Durigan estima impacto de até R$ 100 bilhões com ampliação do limite de faturamento",
    "link": "https://g1.globo.com/politica/noticia/2026/12/17/teto-simples-nacional-durigan-estima-impacto-de-ate-r-100-bilhoes-com-ampliacao-do-limite-de-faturamento.ghtml",
    "source": "g1 Economia",
@@ -384,41 +419,6 @@
    "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/17/trabalhadores-estrangeiros-tem-os-mesmos-direitos-que-os-brasileiros-entenda.ghtml",
    "source": "g1 Economia",
    "published": "2026-12-17T06:00:00+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Consumidores pagarão R$47,8 bilhões em subsídios na conta de energia elétrica em 2027; entenda",
-   "link": "https://g1.globo.com/economia/noticia/2026/12/17/consumidores-pagarao-r478-bilhoes-em-subsidios-na-conta-de-energia-eletrica-em-2027-entenda.ghtml",
-   "source": "g1 Economia",
-   "published": "2026-12-17T03:00:00+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Carro ‘feito no Brasil’ ou só montado aqui? Entenda nova etiqueta de origem das peças",
-   "link": "https://g1.globo.com/carros/noticia/2026/12/17/entenda-nova-etiqueta-que-vai-revelar-origem-das-pecas-dos-carros.ghtml",
-   "source": "g1 Economia",
-   "published": "2026-12-17T03:00:00+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Vale-refeição, alimentação e transporte vão diminuir com a escala 5x2? Veja o que muda",
-   "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/17/vale-refeicao-alimentacao-e-transporte-5x2.ghtml",
-   "source": "g1 Economia",
-   "published": "2026-12-17T03:00:00+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Justiça dos EUA autoriza venda da Character.AI por US$ 25 mi; chats privados entram em disputa e Brasil é um dos maiores mercados",
-   "link": "https://g1.globo.com/tecnologia/noticia/2026/12/16/justica-dos-eua-autoriza-venda-da-characterai-por-us-25-milhoes-em-meio-a-disputa-sobre-chats-privados-de-usuarios.ghtml",
-   "source": "g1 Economia",
-   "published": "2026-12-16T23:33:14+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Senado dos EUA aprova proibição de carros chineses no país até pelo menos 2042",
-   "link": "https://g1.globo.com/carros/noticia/2026/12/16/senado-dos-eua-aprova-proibicao-de-carros-chineses-no-pais-ate-pelo-menos-2042.ghtml",
-   "source": "g1 Economia",
-   "published": "2026-12-16T23:14:23+00:00",
    "sources": 1
   }
  ]
