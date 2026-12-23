@@ -1,32 +1,242 @@
 {
- "generated_at": "2026-12-22T22:47:01.987805+00:00",
+ "generated_at": "2026-12-23T16:19:51.559630+00:00",
  "items": [
   {
-   "title": "Pix bate recorde e supera 331 milhões de transações em um dia",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pix-bate-recorde-e-supera-331-milhoes-de-transacoes-em-um-dia",
+   "title": "BC comunica exposição de dados de 471 mil chaves Pix",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-comunica-exposicao-de-dados-de-471-mil-chaves-pix",
    "source": "Agência Brasil",
-   "published": "2026-12-21T16:41:00+00:00",
+   "published": "2026-12-22T22:49:00+00:00",
    "sources": 2
   },
   {
-   "title": "Cidade de São Paulo registra 35,5°C e bate recorde de calor do ano",
-   "link": "https://www.infomoney.com.br/brasil/cidade-de-sao-paulo-registra-355c-e-bate-recorde-de-calor-do-ano/",
+   "title": "UBS vê cenário difícil para Bolsa brasileira em 2027 e prefere ativos globais",
+   "link": "https://www.infomoney.com.br/mercados/ubs-ve-cenario-dificil-para-bolsa-brasileira-em-2027-e-prefere-ativos-globais/",
    "source": "InfoMoney",
-   "published": "2026-12-22T22:33:41+00:00",
+   "published": "2026-12-23T16:15:00+00:00",
    "sources": 1
   },
   {
-   "title": "Banco Central comunica ocorrência de incidente de segurança na Neon Pagamentos",
-   "link": "https://www.infomoney.com.br/brasil/banco-central-comunica-ocorrencia-de-incidente-de-seguranca-na-neon-pagamentos/",
-   "source": "InfoMoney",
-   "published": "2026-12-22T22:30:57+00:00",
+   "title": "Trabuco anuncia Felipe Salto no Tesouro Nacional; veja suas propostas para meta de inflação e ajuste das contas públicas",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/23/trabuco-anuncia-felipe-salto-no-tesouro-nacional-veja-suas-propostas-para-meta-de-inflacao-e-ajuste-das-contas-publicas.ghtml",
+   "source": "g1 Economia",
+   "published": "2026-12-23T16:14:35+00:00",
    "sources": 1
   },
   {
-   "title": "TSE aceita ação de Flávio contra Lula e Alckmin por suposto abuso de poder",
-   "link": "https://www.infomoney.com.br/politica/tse-aceita-acao-de-flavio-contra-lula-e-alckmin-por-suposto-abuso-de-poder/",
+   "title": "Ministros chegam ao Alvorada na expectativa de anúncio da composição do Lula 4",
+   "link": "https://www.infomoney.com.br/politica/ministros-chegam-ao-alvorada-na-expectativa-de-anuncio-da-composicao-do-lula-4/",
    "source": "InfoMoney",
-   "published": "2026-12-22T22:20:09+00:00",
+   "published": "2026-12-23T16:12:15+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Brasil é o maior prejudicado pela crise com Argentina para 49%, diz Datafolha",
+   "link": "https://www.infomoney.com.br/politica/brasil-e-o-maior-prejudicado-pela-crise-com-argentina-para-49-diz-datafolha/",
+   "source": "InfoMoney",
+   "published": "2026-12-23T16:03:00+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Trabuco anuncia equipe econômica do próximo mandato de Lula",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/23/trabuco-anuncia-equipe-economica-do-proximo-mandato-de-lula.ghtml",
+   "source": "g1 Economia",
+   "published": "2026-12-23T16:02:43+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Inflação persistente nos EUA mantém o Fed no caminho para aumentos dos juros em 2027",
+   "link": "https://www.infomoney.com.br/economia/inflacao-persistente-nos-eua-mantem-o-fed-no-caminho-para-aumentos-dos-juros-em-2027/",
+   "source": "InfoMoney",
+   "published": "2026-12-23T16:01:16+00:00",
+   "sources": 1
+  },
+  {
+   "title": "EUA: vendas de moradias novas caem 11,1% em novembro ante outubro",
+   "link": "https://www.infomoney.com.br/economia/eua-vendas-de-moradias-novas-caem-111-em-novembro-ante-outubro/",
+   "source": "InfoMoney",
+   "published": "2026-12-23T15:56:13+00:00",
+   "sources": 1
+  },
+  {
+   "title": "CVM eleva limite de RLP de 15% para 20% em minicontratos do Ibovespa",
+   "link": "https://www.infomoney.com.br/mercados/cvm-eleva-limite-de-rlp-de-15-para-20-em-minicontratos-do-ibovespa/",
+   "source": "InfoMoney",
+   "published": "2026-12-23T15:55:21+00:00",
+   "sources": 1
+  },
+  {
+   "title": "El Niño deve atingir pico em janeiro; veja os impactos esperados no Brasil em 2027",
+   "link": "https://www.infomoney.com.br/brasil/el-nino-deve-atingir-pico-em-janeiro-veja-os-impactos-esperados-no-brasil-em-2027/",
+   "source": "InfoMoney",
+   "published": "2026-12-23T15:40:00+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Operação contra grupo suspeito de planejar ataque à posse de Lula apreende explosivos",
+   "link": "https://www.infomoney.com.br/brasil/operacao-contra-grupo-suspeito-de-planejar-ataque-a-posse-de-lula-apreende-explosivos/",
+   "source": "InfoMoney",
+   "published": "2026-12-23T15:23:00+00:00",
+   "sources": 1
+  },
+  {
+   "title": "PF indicia Paulo Guedes em investigação sobre suposta fraude com criptoativos",
+   "link": "https://www.infomoney.com.br/politica/pf-indicia-paulo-guedes-em-investigacao-sobre-suposta-fraude-com-criptoativos/",
+   "source": "InfoMoney",
+   "published": "2026-12-23T15:15:00+00:00",
+   "sources": 1
+  },
+  {
+   "title": "S&P rebaixa rating da Nvidia por falhas de governança e vê risco de novo corte",
+   "link": "https://www.infomoney.com.br/mercados/sp-rebaixa-rating-da-nvidia-por-falhas-de-governanca-e-ve-risco-de-novo-corte/",
+   "source": "InfoMoney",
+   "published": "2026-12-23T15:15:00+00:00",
+   "sources": 1
+  },
+  {
+   "title": "MTE: 240 mil pessoas ainda não sacaram o abono salarial de 2026",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mte-240-mil-pessoas-ainda-nao-sacaram-o-abono-salarial-de-2026",
+   "source": "Agência Brasil",
+   "published": "2026-12-23T14:40:00+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Prefeito do Rio sanciona taxa do turismo na cidade",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prefeito-do-rio-sanciona-taxa-do-turismo-na-cidade-0",
+   "source": "Agência Brasil",
+   "published": "2026-12-23T14:34:00+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Renault Boreal recebe 5 estrelas e Hyundai i20 passa com 4 em teste de segurança do Latin NCAP",
+   "link": "https://g1.globo.com/carros/noticia/2026/12/23/renault-boreal-latin-ncap.ghtml",
+   "source": "g1 Economia",
+   "published": "2026-12-23T14:03:02+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Preço dos alimentos: o que ficou mais caro e o que barateou em 2026",
+   "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/23/preco-dos-alimentos-o-que-ficou-mais-caro-e-o-que-barateou-em-2026.ghtml",
+   "source": "g1 Economia",
+   "published": "2026-12-23T13:48:54+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Prévia da inflação acelera em dezembro e faz ano fechar em 5,08%",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibge-previa-da-inflacao-sobe-067-em-dezembro",
+   "source": "Agência Brasil",
+   "published": "2026-12-23T13:36:00+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Trump diz 'vamos ver' sobre lei que restringe chips de IA à China",
+   "link": "https://g1.globo.com/tecnologia/noticia/2026/12/23/trump-diz-vamos-ver-sobre-lei-que-restringe-chips-de-ia-a-china.ghtml",
+   "source": "g1 Economia",
+   "published": "2026-12-23T12:11:03+00:00",
+   "sources": 1
+  },
+  {
+   "title": "IPCA-15: prévia da inflação sobe 0,67% em dezembro e fecha 2026 acima do teto da meta",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/23/ipca-15-previa-da-inflacao-sobe-067percent-em-dezembro.ghtml",
+   "source": "g1 Economia",
+   "published": "2026-12-23T12:00:32+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Dólar oscila com prévia da inflação e nova equipe econômica no radar; Ibovespa sobe",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/23/dolar-ibovespa.ghtml",
+   "source": "g1 Economia",
+   "published": "2026-12-23T12:00:00+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Tesla é processada após morte de médico em acidente com piloto automático",
+   "link": "https://g1.globo.com/carros/noticia/2026/12/23/tesla-e-processada-apos-morte-de-medico-em-acidente-com-piloto-automatico.ghtml",
+   "source": "g1 Economia",
+   "published": "2026-12-23T11:50:45+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Em crise, montadoras alemãs ampliam incentivo para demissão voluntária",
+   "link": "https://g1.globo.com/carros/noticia/2026/12/23/em-crise-montadoras-alemas-ampliam-incentivo-para-demissao-voluntaria.ghtml",
+   "source": "g1 Economia",
+   "published": "2026-12-23T11:13:47+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Brasil supera 3 milhões de veículos emplacados pela 1ª vez em 12 anos; diz pesquisa",
+   "link": "https://g1.globo.com/carros/noticia/2026/12/23/brasil-supera-3-milhoes-de-veiculos-emplacados-pesquisa.ghtml",
+   "source": "g1 Economia",
+   "published": "2026-12-23T10:56:46+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Rodoviária do Rio prevê mais de 860 mil passageiros neste fim de ano",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/rodoviaria-do-rio-preve-mais-de-860-mil-passageiros-neste-fim-de-ano",
+   "source": "Agência Brasil",
+   "published": "2026-12-23T10:27:00+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Licença-paternidade aumenta pela 1ª vez em 40 anos, mas Brasil está longe de países com igualdade entre homens e mulheres",
+   "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/23/licenca-paternidade-aumenta-pela-1a-vez-em-40-anos-mas-brasil-esta-longe-de-paises-com-igualdade-entre-homens-e-mulheres.ghtml",
+   "source": "g1 Economia",
+   "published": "2026-12-23T10:11:09+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Por que Canadá está pedindo à população que guarde dinheiro em espécie?",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/23/por-que-canada-esta-pedindo-a-populacao-que-guarde-dinheiro-em-especie.ghtml",
+   "source": "g1 Economia",
+   "published": "2026-12-23T07:00:01+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Quantos gramas de proteína tem um ovo? Entenda o que explica a febre de contar proteínas e se isso vale para você",
+   "link": "https://g1.globo.com/saude/noticia/2026/12/23/quantos-gramas-de-proteina-tem-um-ovo-entenda-o-que-explica-a-febre-de-contar-proteinas-e-se-isso-vale-para-voce.ghtml",
+   "source": "g1 Economia",
+   "published": "2026-12-23T07:00:01+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Chester menor, panetone zero e menos álcool: como a indústria se adapta ao Natal na era das canetas emagrecedoras",
+   "link": "https://g1.globo.com/empreendedorismo/noticia/2026/12/23/chester-menor-panetone-zero-e-menos-alcool-como-a-industria-se-adapta-ao-natal-na-era-das-canetas-emagrecedoras.ghtml",
+   "source": "g1 Economia",
+   "published": "2026-12-23T06:00:00+00:00",
+   "sources": 1
+  },
+  {
+   "title": "OpenAI desativa modelo de IA após ele criar um mundo virtual para um 'casamento'",
+   "link": "https://g1.globo.com/tecnologia/noticia/2026/12/23/openai-desativa-modelo-de-ia-apos-ele-criar-um-mundo-virtual-para-um-casamento.ghtml",
+   "source": "g1 Economia",
+   "published": "2026-12-23T06:00:00+00:00",
+   "sources": 1
+  },
+  {
+   "title": "IA pode facilitar ataques a bancos e colocar dinheiro de clientes em risco? Entenda",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/23/ia-risco-bancos.ghtml",
+   "source": "g1 Economia",
+   "published": "2026-12-23T05:00:00+00:00",
+   "sources": 1
+  },
+  {
+   "title": "REPRISE - A crise do modelo econômico e a inteligência artificial - O Assunto #1872",
+   "link": "https://g1.globo.com/podcast/o-assunto/noticia/2026/12/23/reprise-a-crise-do-modelo-economico-e-a-inteligencia-artificial-o-assunto-1872.ghtml",
+   "source": "g1 Economia",
+   "published": "2026-12-23T03:30:00+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Lei do Primeiro Emprego muda regras para contratações de jovens; FGTS será menor",
+   "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/23/lei-do-primeiro-emprego-muda-regras-para-contratacoes-de-jovens-em-primeiro-emprego-fgts-sera-menor.ghtml",
+   "source": "g1 Economia",
+   "published": "2026-12-23T03:00:00+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Anac amplia presença de fiscais em 19 aeroportos do país",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/anac-amplia-presenca-de-fiscais-em-19-aeroportos-do-pais",
+   "source": "Agência Brasil",
+   "published": "2026-12-22T23:12:00+00:00",
    "sources": 1
   },
   {
@@ -37,66 +247,10 @@
    "sources": 1
   },
   {
-   "title": "Aliados de Flávio Bolsonaro criticam operação da PF e questionam atuação do STF",
-   "link": "https://www.infomoney.com.br/politica/aliados-de-flavio-bolsonaro-criticam-operacao-da-pf-e-questionam-atuacao-do-stf/",
-   "source": "InfoMoney",
-   "published": "2026-12-22T21:58:43+00:00",
-   "sources": 1
-  },
-  {
-   "title": "BC comunica vazamento de dados de mais de 471 mil chaves Pix de clientes da Neon Pagamentos",
-   "link": "https://g1.globo.com/economia/noticia/2026/12/22/bc-comunica-vazamento-de-dados-de-mais-de-400-mil-chaves-pix-de-clientes-da-neon-pagamentos.ghtml",
-   "source": "g1 Economia",
-   "published": "2026-12-22T21:56:41+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Trabuco define George Santoro como secretário executivo",
-   "link": "https://www.infomoney.com.br/politica/trabuco-define-george-santoro-como-secretario-executivo/",
-   "source": "InfoMoney",
-   "published": "2026-12-22T21:55:04+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Petrobras estende prazo de avaliação de política de preços de combustíveis",
-   "link": "https://www.infomoney.com.br/mercados/petrobras-petr4-estende-periodo-para-apuracao-de-politica-de-precos-de-combustiveis/",
-   "source": "InfoMoney",
-   "published": "2026-12-22T21:51:04+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Moraes reduz pena de homem que quebrou relógio de Dom João VI e ‘Fátima de Tubarão’",
-   "link": "https://www.infomoney.com.br/politica/moraes-reduz-pena-de-homem-que-quebrou-relogio-de-dom-joao-vi-e-fatima-de-tubarao/",
-   "source": "InfoMoney",
-   "published": "2026-12-22T21:48:10+00:00",
-   "sources": 1
-  },
-  {
    "title": "Rio espera receber 1,1 milhão de turistas nas próximas duas semanas",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/rio-espera-receber-11-milhao-de-turistas-nas-proximas-duas-semanas",
    "source": "Agência Brasil",
    "published": "2026-12-22T21:47:00+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Celulares feitos para durar menos? O que muda com projeto aprovado no Congresso",
-   "link": "https://www.infomoney.com.br/politica/celulares-feitos-para-durar-menos-o-que-muda-com-projeto-aprovado-no-congresso/",
-   "source": "InfoMoney",
-   "published": "2026-12-22T21:38:08+00:00",
-   "sources": 1
-  },
-  {
-   "title": "BC atuará com CVM na regulação e supervisão de ativos tokenizados e criptoativos",
-   "link": "https://www.infomoney.com.br/mercados/bc-atuara-com-cvm-na-regulacao-e-supervisao-de-ativos-tokenizados-e-criptoativos/",
-   "source": "InfoMoney",
-   "published": "2026-12-22T21:30:56+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Ibovespa fecha com baixa, após quatro sessões de altas; dólar fica negativo",
-   "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-22122026/",
-   "source": "InfoMoney",
-   "published": "2026-12-22T21:24:49+00:00",
    "sources": 1
   },
   {
@@ -114,7 +268,7 @@
    "sources": 1
   },
   {
-   "title": "Carro voador da Embraer atinge velocidade de 157 km/h em voo inédito no interior de SP",
+   "title": "Velocidade recorde: carro voador da Embraer atinge 157 km/h em voo inédito no interior de SP",
    "link": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/22/carro-voador-da-embraer-atinge-velocidade-de-157-kmh-em-voo-inedito-no-interior-de-sp.ghtml",
    "source": "g1 Economia",
    "published": "2026-12-22T19:18:25+00:00",
@@ -254,13 +408,6 @@
    "sources": 1
   },
   {
-   "title": "Toffoli homologa acordo que adia reforma tributária em dois meses",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses",
-   "source": "Agência Brasil",
-   "published": "2026-12-21T17:46:00+00:00",
-   "sources": 1
-  },
-  {
    "title": "Após falha com agentes de IA, OpenAI anuncia acesso restrito a modelos avançados",
    "link": "https://g1.globo.com/tecnologia/noticia/2026/12/21/openai-acesso-modelos-avancados.ghtml",
    "source": "g1 Economia",
@@ -272,153 +419,6 @@
    "link": "https://g1.globo.com/economia/noticia/2026/12/21/ministro-dias-toffoli-homologa-adiamento-da-reforma-tributaria.ghtml",
    "source": "g1 Economia",
    "published": "2026-12-21T17:00:12+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Regulamentação da IA: votação na Câmara é adiada para fevereiro de 2027",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/21/regulamentacao-da-ia-votacao-na-camara-e-adiada-para-fevereiro-de-2027.ghtml",
-   "source": "g1 Economia",
-   "published": "2026-12-21T16:35:49+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Mercado aumenta expectativa de inflação em 2027 e reduz a de juros",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-aumenta-expectativa-de-inflacao-em-2027-mas-reduz-de-juros",
-   "source": "Agência Brasil",
-   "published": "2026-12-21T13:45:00+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Boletim Focus: mercado reduz projeção do PIB de 2026 de 1,70% para 1,69%",
-   "link": "https://g1.globo.com/economia/noticia/2026/12/21/economistas-do-mercado-financeiro-reduzem-projecao-do-pib-de-2026-de-170percent-para-169percent.ghtml",
-   "source": "g1 Economia",
-   "published": "2026-12-21T13:12:50+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Acionistas da Nvidia cobram mudanças no conselho e explicações sobre influência política",
-   "link": "https://g1.globo.com/tecnologia/noticia/2026/12/21/nvidia-acionista-mudancas.ghtml",
-   "source": "g1 Economia",
-   "published": "2026-12-21T12:34:23+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Dólar fecha a R$ 5,65, com possível adiamento da reforma tributária no radar; Ibovespa sobe",
-   "link": "https://g1.globo.com/economia/noticia/2026/12/21/dolar-ibovespa.ghtml",
-   "source": "g1 Economia",
-   "published": "2026-12-21T12:00:27+00:00",
-   "sources": 1
-  },
-  {
-   "title": "As 20 famílias mais ricas do mundo acumulam fortuna de R$ 14,3 trilhões; veja ranking",
-   "link": "https://g1.globo.com/economia/noticia/2026/12/21/familias-mais-ricas-do-mundo-ranking-2026.ghtml",
-   "source": "g1 Economia",
-   "published": "2026-12-21T11:26:25+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Como uma pequena cidade rica em terras raras no interior de Goiás virou peça-chave da disputa global entre EUA e China",
-   "link": "https://g1.globo.com/go/goias/noticia/2026/12/21/como-uma-pequena-cidade-rica-em-terras-raras-no-interior-de-goias-virou-peca-chave-da-disputa-global-entre-eua-e-china.ghtml",
-   "source": "g1 Economia",
-   "published": "2026-12-21T10:33:59+00:00",
-   "sources": 1
-  },
-  {
-   "title": "ANPD anuncia seu primeiro concurso público, com salário de R$ 17,7 mil; veja como participar",
-   "link": "https://g1.globo.com/trabalho-e-carreira/concursos/noticia/2026/12/21/anpd-publica-edital-de-concurso-veja-como-participar.ghtml",
-   "source": "g1 Economia",
-   "published": "2026-12-21T10:20:31+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Reforma tributária: adiamento pode ter impacto de até R$11,3 bilhões, diz o governo",
-   "link": "https://g1.globo.com/economia/noticia/2026/12/21/reforma-tributaria-adiamento-pode-ter-impacto-fiscal-de-ate-r113-bi-segundo-governo.ghtml",
-   "source": "g1 Economia",
-   "published": "2026-12-21T10:00:00+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Casas Bahia tem prejuízo de quase R$ 4,5 bilhões no 3º trimestre de 2026",
-   "link": "https://g1.globo.com/economia/negocios/noticia/2026/12/21/casas-bahia-tem-prejuizo-de-quase-r-45-bilhoes-no-3o-trimestre.ghtml",
-   "source": "g1 Economia",
-   "published": "2026-12-21T09:54:20+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Nove pessoas são indiciadas por ataque hacker milionário a banco francês",
-   "link": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/21/nove-pessoas-sao-indiciadas-por-ataque-hacker-milionario-a-banco-frances.ghtml",
-   "source": "g1 Economia",
-   "published": "2026-12-21T09:45:30+00:00",
-   "sources": 1
-  },
-  {
-   "title": "13º salário: valor não caiu na conta ou veio errado? Veja o que fazer e quais são seus direitos",
-   "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/21/13o-salario-valor-nao-caiu-na-conta-ou-veio-errado-veja-o-que-fazer-e-quais-sao-seus-direitos.ghtml",
-   "source": "g1 Economia",
-   "published": "2026-12-21T06:00:01+00:00",
-   "sources": 1
-  },
-  {
-   "title": "BC impõe limites de até R$ 7 mil para movimentação de dinheiro recebido fora do horário comercial",
-   "link": "https://g1.globo.com/economia/noticia/2026/12/21/bc-estabelece-limites-de-ate-r-7-mil-para-movimentacao-de-dinheiro-recebido-fora-do-horario-comercial.ghtml",
-   "source": "g1 Economia",
-   "published": "2026-12-21T06:00:01+00:00",
-   "sources": 1
-  },
-  {
-   "title": "B3: bolsa de valores não terá pregão nas vésperas de Natal e Ano Novo; veja calendário",
-   "link": "https://g1.globo.com/economia/noticia/2026/12/21/b3-bolsa-de-valores-nao-tera-pregao-nas-vesperas-de-natal-e-ano-novo-veja-calendario.ghtml",
-   "source": "g1 Economia",
-   "published": "2026-12-21T06:00:01+00:00",
-   "sources": 1
-  },
-  {
-   "title": "IPVA 2027: calendário já está disponível em 14 estados; veja datas e quais têm desconto",
-   "link": "https://g1.globo.com/carros/noticia/2026/12/21/ipva-2027-com-desconto.ghtml",
-   "source": "g1 Economia",
-   "published": "2026-12-21T06:00:00+00:00",
-   "sources": 1
-  },
-  {
-   "title": "O tamanho do Brasil na geopolítica do agro - O Assunto #1870",
-   "link": "https://g1.globo.com/podcast/o-assunto/noticia/2026/12/21/o-tamanho-do-brasil-na-geopolitica-do-agro-o-assunto-1870.ghtml",
-   "source": "g1 Economia",
-   "published": "2026-12-21T03:30:00+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Receita Federal abre inscrições para concurso com salários de até R$ 22,9 mil; veja como participar",
-   "link": "https://g1.globo.com/trabalho-e-carreira/concursos/noticia/2026/12/21/receita-federal-abre-inscricoes-para-concurso-com-salarios-de-ate-r-229-mil-veja-como-participar.ghtml",
-   "source": "g1 Economia",
-   "published": "2026-12-21T03:00:00+00:00",
-   "sources": 1
-  },
-  {
-   "title": "'Vingadores: Doutor Destino' ignora críticas ruins e bate recorde histórico de bilheteria global",
-   "link": "https://g1.globo.com/pop-arte/cinema/noticia/2026/12/20/vingadores-doutor-destino-ignora-criticas-ruins-e-bate-recorde-historico-de-bilheteria-global.ghtml",
-   "source": "g1 Economia",
-   "published": "2026-12-20T18:05:14+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Maioria dos consumidores deixa compras de Natal para a última semana",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/maioria-dos-consumidor-deixa-compras-de-natal-para-ultima-semana",
-   "source": "Agência Brasil",
-   "published": "2026-12-20T17:16:00+00:00",
-   "sources": 1
-  },
-  {
-   "title": "A tecnologia que permite ver através das paredes (usando apenas um roteador wi-fi)",
-   "link": "https://g1.globo.com/tecnologia/noticia/2026/12/20/a-tecnologia-que-permite-ver-atraves-das-paredes-usando-apenas-um-roteador-wi-fi.ghtml",
-   "source": "g1 Economia",
-   "published": "2026-12-20T13:42:41+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Projetos com cavalos ajudam crianças e jovens na região de Presidente Prudente",
-   "link": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/12/20/projetos-com-cavalos-ajudam-criancas-e-jovens-na-regiao-de-presidente-prudente.ghtml",
-   "source": "g1 Economia",
-   "published": "2026-12-20T10:30:00+00:00",
    "sources": 1
   }
  ]
