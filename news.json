@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T23:10:19.829464+00:00",
+ "generated_at": "2026-12-30T19:19:31.695917+00:00",
  "items": [
   {
    "title": "Banco do Brasil confirma indicação de Rossano Maranhão à presidência",
@@ -9,80 +9,227 @@
    "sources": 2
   },
   {
+   "title": "Vorcaro passa por biópsia em hospital de Brasília e segue sem previsão de alta",
+   "link": "https://www.infomoney.com.br/politica/vorcaro-passa-por-biopsia-em-hospital-de-brasilia-e-segue-sem-previsao-de-alta/",
+   "source": "InfoMoney",
+   "published": "2026-12-30T19:18:33+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Taxas do Tesouro Direto caem após Caged fraco; Fed indica mais altas de juros",
+   "link": "https://www.infomoney.com.br/onde-investir/tesouro-direto-abertura-fechamento-30122026/",
+   "source": "InfoMoney",
+   "published": "2026-12-30T19:10:29+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Moraes nega redução da pena de Bolsonaro com base na Lei da Dosimetria",
+   "link": "https://www.infomoney.com.br/politica/moraes-nega-pedido-de-dosimetria-e-mantem-pena-de-bolsonaro-em-27-anos/",
+   "source": "InfoMoney",
+   "published": "2026-12-30T19:02:39+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Dívida bruta sobe a 83,6% do PIB em novembro, maior nível desde 2021",
+   "link": "https://www.infomoney.com.br/economia/divida-bruta-sobe-a-836-do-pib-em-novembro-maior-nivel-desde-2021/",
+   "source": "InfoMoney",
+   "published": "2026-12-30T18:58:31+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Houthis dizem ter atacado usina, dois portos e um aeroporto na Arábia Saudita",
+   "link": "https://www.infomoney.com.br/mundo/houthis-dizem-ter-atacado-usina-dois-portos-e-um-aeroporto-na-arabia-saudita/",
+   "source": "InfoMoney",
+   "published": "2026-12-30T18:52:45+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Advogada chinesa seduzia diplomatas dos EUA a mando de Pequim, diz investigação",
+   "link": "https://www.infomoney.com.br/business/global/advogada-chinesa-seduzia-diplomatas-dos-eua-a-mando-de-pequim-diz-investigacao/",
+   "source": "InfoMoney",
+   "published": "2026-12-30T18:47:24+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Onda de calor: como usar o ar-condicionado sem pesar na conta de luz?",
+   "link": "https://www.infomoney.com.br/consumo/onda-de-calor-como-usar-o-ar-condicionado-sem-pesar-na-conta-de-luz/",
+   "source": "InfoMoney",
+   "published": "2026-12-30T18:44:38+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Dívida pública federal sobe 1,82% em novembro e atinge R$ 9,67 trilhões",
+   "link": "https://www.infomoney.com.br/economia/divida-publica-federal-sobe-182-em-novembro-e-atinge-r-967-trilhoes/",
+   "source": "InfoMoney",
+   "published": "2026-12-30T18:35:04+00:00",
+   "sources": 1
+  },
+  {
+   "title": "SpaceX usou IA da Anthropic em segredo para treinar Grok, diz NYT",
+   "link": "https://www.infomoney.com.br/business/spacex-usou-ia-da-anthropic-em-segredo-para-treinar-grok-diz-nyt/",
+   "source": "InfoMoney",
+   "published": "2026-12-30T18:31:45+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Brasil registra saída de US$ 4,8 bi em dezembro até o dia 24, diz BC",
+   "link": "https://www.infomoney.com.br/mercados/brasil-registra-saida-de-us-48-bi-em-dezembro-ate-o-dia-24-diz-bc/",
+   "source": "InfoMoney",
+   "published": "2026-12-30T18:29:01+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Marinho: cenário externo e tarifaço dos EUA afetaram emprego no Brasil",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/marinho-cenario-externo-e-tarifaco-dos-eua-afetaram-emprego-no-brasil",
+   "source": "Agência Brasil",
+   "published": "2026-12-30T17:04:00+00:00",
+   "sources": 1
+  },
+  {
+   "title": "BC abre concurso e adota medida que amplia participação feminina",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-abre-concurso-e-adota-medida-que-amplia-participacao-feminina",
+   "source": "Agência Brasil",
+   "published": "2026-12-30T16:15:00+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Lei garante Bolsa Família a trabalhador rural contratado por safra",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/lei-garante-bolsa-familia-trabalhador-rural-contratado-por-safra",
+   "source": "Agência Brasil",
+   "published": "2026-12-30T15:54:00+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Anunciado para compor Fazenda, Bráulio Borges desiste de cargo; e futuro secretário assina artigo com crítica à gestão Dilma",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/30/anunciado-para-a-equipe-da-fazenda-braulio-borges-desiste-do-cargo-samuel-pessoa-critica-gestao-de-dilma-na-economia-em-artigo.ghtml",
+   "source": "g1 Economia",
+   "published": "2026-12-30T15:20:55+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Brasil perde 12 mil empregos em novembro; saldo do ano é positivo",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-perde-12-mil-empregos-em-novembro-saldo-do-ano-e-positivo",
+   "source": "Agência Brasil",
+   "published": "2026-12-30T15:08:00+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Brasil fecha 12,7 mil empregos formais em novembro, pior resultado para o mês desde 2020, diz Ministério do Trabalho",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/30/brasil-fecha-127-mil-empregos-formais-em-novembro-pior-resultado-para-o-mes-desde-2020.ghtml",
+   "source": "g1 Economia",
+   "published": "2026-12-30T13:37:23+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Estatais federais acumulam déficit recorde de R$ 11,8 bilhões até novembro, mais que o dobro de todo ano passado",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/30/estatais-federais-acumulam-deficit-recorde-de-r-118-bilhoes-ate-novembro-mais-que-o-dobro-de-todo-ano-passado.ghtml",
+   "source": "g1 Economia",
+   "published": "2026-12-30T12:11:14+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Dia 31 de dezembro é feriado? Entenda o que diz a lei",
+   "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/30/dia-31-de-dezembro-e-feriado-entenda-o-que-diz-a-lei.ghtml",
+   "source": "g1 Economia",
+   "published": "2026-12-30T12:03:26+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Dólar opera em alta de olho em ata do Fed; Ibovespa avança",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/30/dolar-ibovespa.ghtml",
+   "source": "g1 Economia",
+   "published": "2026-12-30T12:00:11+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Contas públicas têm déficit de R$ 12,4 bilhões em novembro; dívida sobe para 83,6% do PIB, maior nível em quase seis anos",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/30/contas-publicas-tem-deficit-de-r-124-bilhoes-em-novembro-divida-sobe-para-836percent-do-pib-maior-nivel-em-quase-seis-anos.ghtml",
+   "source": "g1 Economia",
+   "published": "2026-12-30T11:37:56+00:00",
+   "sources": 1
+  },
+  {
+   "title": "O conglomerado secreto que domina a economia de Cuba",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/30/o-conglomerado-secreto-que-domina-a-economia-de-cuba.ghtml",
+   "source": "g1 Economia",
+   "published": "2026-12-30T11:22:06+00:00",
+   "sources": 1
+  },
+  {
+   "title": "LCI e LCA passam a pagar IR de 5% em 2027; veja o que muda",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/lci-e-lca-passam-pagar-ir-de-5-em-2027-veja-o-que-muda",
+   "source": "Agência Brasil",
+   "published": "2026-12-30T11:06:00+00:00",
+   "sources": 1
+  },
+  {
+   "title": "'Loucos' e 'vacas': críticas de CEO a clientes da Gucci ampliam crise e pressionam ações do grupo",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/30/criticas-de-ceo-a-clientes-da-gucci-ampliam-crise-e-pressionam-acoes-do-grupo.ghtml",
+   "source": "g1 Economia",
+   "published": "2026-12-30T11:04:06+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Abono salarial: prazo para saque termina nesta quarta-feira",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/abono-salarial-prazo-para-saque-termina-nesta-quarta-feira",
+   "source": "Agência Brasil",
+   "published": "2026-12-30T10:27:00+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Receita paga lote da malha fina do Imposto de Renda nesta quarta",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-paga-lote-da-malha-fina-do-imposto-de-renda-nesta-quarta",
+   "source": "Agência Brasil",
+   "published": "2026-12-30T10:14:00+00:00",
+   "sources": 1
+  },
+  {
+   "title": "LISTA: veja 10 carros de até R$ 150 mil com os maiores porta-malas",
+   "link": "https://g1.globo.com/carros/noticia/2026/12/30/lista-veja-10-carros-de-ate-r-150-mil-com-os-maiores-porta-malas.ghtml",
+   "source": "g1 Economia",
+   "published": "2026-12-30T08:00:00+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Aumento no faturamento, perdão das dívidas e mais: veja tudo o que muda para o MEI em 2027",
+   "link": "https://g1.globo.com/empreendedorismo/noticia/2026/12/30/tudo-o-que-muda-para-o-mei-em-2027.ghtml",
+   "source": "g1 Economia",
+   "published": "2026-12-30T06:00:00+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Lei antidesmatamento da UE começa a valer nesta quarta; veja o que muda para o agro brasileiro",
+   "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/30/lei-antidesmatamento-da-ue-comeca-a-valer-nesta-quarta-veja-o-que-muda-para-o-agro-brasileiro.ghtml",
+   "source": "g1 Economia",
+   "published": "2026-12-30T03:00:01+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Mega da Virada 2026 paga R$ 1 bi: até quando posso jogar?",
+   "link": "https://g1.globo.com/loterias/noticia/2026/12/30/mega-da-virada-2026-paga-r-1-bi-ate-quando-posso-jogar.ghtml",
+   "source": "g1 Economia",
+   "published": "2026-12-30T03:00:00+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Abono Salarial PIS/Pasep 2026: prazo para saque termina hoje; veja como receber",
+   "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/30/abono-salarial-pispasep-2026-prazo-para-saque-termina-hoje-veja-como-receber.ghtml",
+   "source": "g1 Economia",
+   "published": "2026-12-30T03:00:00+00:00",
+   "sources": 1
+  },
+  {
+   "title": "Pagamento do INSS de janeiro: veja calendário e datas",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/30/pagamento-do-inss-de-janeiro-veja-calendario-e-datas.ghtml",
+   "source": "g1 Economia",
+   "published": "2026-12-30T03:00:00+00:00",
+   "sources": 1
+  },
+  {
    "title": "Brasil aciona Lei da Reciprocidade contra União Europeia",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-aciona-lei-da-reciprocidade-contra-uniao-europeia",
    "source": "Agência Brasil",
    "published": "2026-12-29T22:58:00+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Posse de Maranhão no BB depende de rito que prevê análise e decreto de nomeação",
-   "link": "https://www.infomoney.com.br/politica/posse-de-maranhao-no-bb-depende-de-rito-que-preve-analise-e-decreto-de-nomeacao/",
-   "source": "InfoMoney",
-   "published": "2026-12-29T22:25:53+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Magalu (MGLU3) cai mais de 19% após negar tratativas com JD; entenda o caso",
-   "link": "https://www.infomoney.com.br/mercados/magalu-mglu3-cai-apos-negar-tratativas-com-jd/",
-   "source": "InfoMoney",
-   "published": "2026-12-29T22:17:24+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Banco do Brasil (BBAS3): ações fecham com alta de 2,5% após anúncio de novo CEO",
-   "link": "https://www.infomoney.com.br/mercados/banco-do-brasil-bbas3-desempenho-ceo/",
-   "source": "InfoMoney",
-   "published": "2026-12-29T22:01:18+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Ações nos EUA fecham em baixa, com IA e alta dos rendimentos gerando cautela",
-   "link": "https://www.infomoney.com.br/mercados/acoes-nos-eua-fecham-em-baixa-com-ia-e-alta-dos-rendimentos-gerando-cautela/",
-   "source": "InfoMoney",
-   "published": "2026-12-29T21:58:04+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Cuba endurece repressão após ataque dos EUA, dizem grupos de direitos humanos",
-   "link": "https://www.infomoney.com.br/mundo/cuba-endurece-repressao-apos-ataque-dos-eua-dizem-grupos-de-direitos-humanos/",
-   "source": "InfoMoney",
-   "published": "2026-12-29T21:52:56+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Os melhores e os piores pregões do Ibovespa em 2026; veja lista",
-   "link": "https://www.infomoney.com.br/mercados/os-melhores-e-os-piores-pregoes-do-ibovespa-em-2026-veja-lista/",
-   "source": "InfoMoney",
-   "published": "2026-12-29T21:52:32+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Comandante das forças de drones da Ucrânia se preocupa com uso da IA na guerra",
-   "link": "https://www.infomoney.com.br/mundo/comandante-das-forcas-de-drones-da-ucrania-se-preocupa-com-uso-da-ia-na-guerra/",
-   "source": "InfoMoney",
-   "published": "2026-12-29T21:49:58+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Ações de empresas de commodities ligadas a Cuba disparam após ataque dos EUA",
-   "link": "https://www.infomoney.com.br/mercados/acoes-de-empresas-de-commodities-ligadas-a-cuba-disparam-apos-ataque-dos-eua/",
-   "source": "InfoMoney",
-   "published": "2026-12-29T21:43:59+00:00",
-   "sources": 1
-  },
-  {
-   "title": "México pode oferecer refúgio a autoridades cubanas, dizem fontes",
-   "link": "https://www.infomoney.com.br/mundo/mexico-pode-oferecer-refugio-a-autoridades-cubanas-dizem-fontes/",
-   "source": "InfoMoney",
-   "published": "2026-12-29T21:38:30+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Ibovespa fecha em alta com apoio de Petrobras, mas volume reduzido",
-   "link": "https://www.infomoney.com.br/mercados/ibovespa-fecha-em-alta-com-apoio-de-petrobras-mas-volume-reduzido/",
-   "source": "InfoMoney",
-   "published": "2026-12-29T21:35:56+00:00",
    "sources": 1
   },
   {
@@ -97,13 +244,6 @@
    "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/29/governo-pede-aplicacao-de-lei-da-reciprocidade-contra-ue-por-barreiras-ao-agro-brasileiro.ghtml",
    "source": "g1 Economia",
    "published": "2026-12-29T19:50:28+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Déficit do Governo Central cai 55% em novembro",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/deficit-do-governo-central-cai-55-em-novembro",
-   "source": "Agência Brasil",
-   "published": "2026-12-29T19:00:00+00:00",
    "sources": 1
   },
   {
@@ -128,13 +268,6 @@
    "sources": 1
   },
   {
-   "title": "IGP-M desacelera para 0,43% em dezembro e fecha o ano em 6,73%",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/igp-m-desacelera-para-043-em-dezembro-e-fecha-o-ano-em-673",
-   "source": "Agência Brasil",
-   "published": "2026-12-29T16:25:00+00:00",
-   "sources": 1
-  },
-  {
    "title": "Ações do Magazine Luiza tombam quase 20% após empresa negar negociações com gigante chinesa",
    "link": "https://g1.globo.com/economia/noticia/2026/12/29/acoes-do-magazine-luiza-despencam-mais-de-10percent-apos-empresa-negar-negociacoes-com-gigante-chinesa.ghtml",
    "source": "g1 Economia",
@@ -146,13 +279,6 @@
    "link": "https://g1.globo.com/economia/noticia/2026/12/29/banco-central-vai-exigir-autorizacao-previa-para-oferecer-emprestimo-no-pix.ghtml",
    "source": "g1 Economia",
    "published": "2026-12-29T14:55:53+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Desemprego cai para 5%, menor taxa desde 2012",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/desemprego-cai-para-5-menor-taxa-desde-2012",
-   "source": "Agência Brasil",
-   "published": "2026-12-29T13:17:00+00:00",
    "sources": 1
   },
   {
@@ -198,38 +324,10 @@
    "sources": 1
   },
   {
-   "title": "Governo propõe avaliação de R$ 547 bilhões em benefícios tributários",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-propoe-avaliacao-de-r-547-bilhoes-em-beneficios-tributarios",
-   "source": "Agência Brasil",
-   "published": "2026-12-28T22:58:00+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Aeroporto Campo de Marte retoma voos comerciais após 90 anos",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/aeroporto-campo-de-marte-retoma-voos-comerciais-apos-90-anos",
-   "source": "Agência Brasil",
-   "published": "2026-12-28T21:44:00+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Banco Central amplia proteção ao consumidor em empréstimos pelo Pix",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-central-amplia-protecao-ao-consumidor-em-emprestimos-pelo-pix",
-   "source": "Agência Brasil",
-   "published": "2026-12-28T21:08:00+00:00",
-   "sources": 1
-  },
-  {
    "title": "Filipinas prorrogam proibição de importação de carne suína, mas permitem isenções limitadas",
    "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/28/filipinas-prorrogam-proibicao-de-importacao-de-carne-suina-mas-permitem-isencoes-limitadas.ghtml",
    "source": "g1 Economia",
    "published": "2026-12-28T19:50:18+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Mercado eleva previsão de inflação e reduz a de crescimento econômico",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-eleva-previsao-de-inflacao-e-reduz-de-crescimento-economico",
-   "source": "Agência Brasil",
-   "published": "2026-12-28T18:13:00+00:00",
    "sources": 1
   },
   {
@@ -293,48 +391,6 @@
    "link": "https://g1.globo.com/mundo/noticia/2026/12/27/trump-anuncia-que-nao-assinara-lei-sobre-exportacao-de-chips-china.ghtml",
    "source": "g1 Economia",
    "published": "2026-12-27T21:56:15+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Presidente do Banco Central de Israel renuncia após oito anos no cargo",
-   "link": "https://g1.globo.com/economia/noticia/2026/12/27/presidente-do-banco-central-de-israel-renuncia-apos-oito-anos-no-cargo.ghtml",
-   "source": "g1 Economia",
-   "published": "2026-12-27T16:55:59+00:00",
-   "sources": 1
-  },
-  {
-   "title": "'Me aposentei': profissionais que abandonaram carreiras para produzir conteúdo erótico",
-   "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/27/profissionais-carreiras-conteudo-erotico.ghtml",
-   "source": "g1 Economia",
-   "published": "2026-12-27T10:56:52+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Cavalos de competição na região de Itapetininga recebem tratamento de atletas para recuperação",
-   "link": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/12/27/cavalos-de-competicao-na-regiao-de-itapetininga-recebem-tratamento-de-atletas-para-recuperacao.ghtml",
-   "source": "g1 Economia",
-   "published": "2026-12-27T10:30:00+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Família de Araçatuba mantém viva a cultura dos relógios cuco",
-   "link": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/12/27/familia-de-aracatuba-mantem-viva-a-cultura-dos-relogios-cuco.ghtml",
-   "source": "g1 Economia",
-   "published": "2026-12-27T10:30:00+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Do brinde ao churrasco do dia 1º: qual espumante servir no Ano-Novo",
-   "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/27/do-brinde-ao-churrasco-do-dia-1o-qual-espumante-servir-no-ano-novo.ghtml",
-   "source": "g1 Economia",
-   "published": "2026-12-27T09:00:00+00:00",
-   "sources": 1
-  },
-  {
-   "title": "Casal transforma tradição de família em fábrica de chocolates e usa casca do cacau para fazer chá no ES",
-   "link": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/27/casal-transforma-tradicao-de-familia-em-fabrica-de-chocolates-e-aproveita-casca-do-cacau-para-fazer-cha-no-es.ghtml",
-   "source": "g1 Economia",
-   "published": "2026-12-27T07:00:01+00:00",
    "sources": 1
   }
  ]
